@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لعبة الغاز</title>
+  <link rel="stylesheet" href="dds.css">
+</head>
+<body>
+  <h1>لعبة الألغاز</h1>
+
+  <div id="counter"></div>
+  <h2 id="question"></h2>
+
+  <div id="options"></div>
+
+  <p id="feedback"></p>
+  <p id="attempts"></p>
+
+  <div class="controls">
+    <button id="playBtn">تشغيل الموسيقى 🎵</button>
+    <button id="pauseBtn">إيقاف الموسيقى ⏸️</button>
+  </div>
+
+  <!-- أصوات -->
+  <audio id="bg-music" preload="auto" loop>
+    <source src="bg.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="correct-sound" preload="auto">
+    <source src="correct.mp3" type="audio/mpeg" />
+  </audio>
+  <audio id="wrong-sound" preload="auto">
+    <source src="wrong.mp3" type="audio/mpeg" />
+  </audio>
+
+ 
+  <script src="game.js"></script>
+</body>
+</html>
+
+
+
+
